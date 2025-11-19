@@ -1,0 +1,172 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body.dark {
+  background: #000;
+  color: #fff;
+}
+
+a {
+  text-decoration: none;
+}
+
+
+nav {
+  background: #111;
+  padding: 15px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav .logo {
+  color: red;
+  font-weight: bold;
+  font-size: 24px;
+}
+
+nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+nav ul li a {
+  color: white;
+  font-size: 16px;
+}
+
+nav ul li a.active,
+nav ul li a:hover {
+  color: red;
+}
+
+
+.hero {
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 5%;
+  background: url('https://images.pexels.com/photos/1552252/pexels-photo-1552252.jpeg') center/cover no-repeat;
+}
+
+.hero h1 {
+  font-size: 48px;
+  color: red;
+}
+
+.hero p {
+  margin-top: 10px;
+  font-size: 18px;
+  color: white;
+}
+
+.btn {
+  display: inline-block;
+  background: red;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 5px;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+
+.page-header {
+  text-align: center;
+  padding: 50px 0;
+}
+
+.plans {
+  display: flex;
+  padding: 40px 5%;
+  gap: 30px;
+}
+
+.plan-card {
+  background: #111;
+  padding: 25px;
+  flex: 1;
+  border-radius: 10px;
+  border: 2px solid #222;
+}
+
+.plan-card h3 {
+  color: red;
+}
+
+.plan-card ul {
+  margin: 15px 0;
+  list-style: square;
+  padding-left: 20px;
+}
+
+.price {
+  font-size: 22px;
+  font-weight: bold;
+  margin: 15px 0;
+  color: white;
+}
+
+.btn-plan {
+  display: block;
+  background: red;
+  text-align: center;
+  padding: 10px;
+  border-radius: 5px;
+  color: white;
+  font-weight: bold;
+}
+
+.highlight {
+  border: 2px solid red;
+}
+
+
+.contact {
+  padding: 40px 5%;
+  display: flex;
+  justify-content: center;
+}
+
+form {
+  width: 400px;
+  background: #111;
+  padding: 30px;
+  border-radius: 10px;
+  border: 2px solid #222;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  background: #222;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+form button {
+  background: red;
+  padding: 12px;
+  border: none;
+  cursor: pointer;
+  color: white;
+  border-radius: 5px;
+  width: 100%;
+}
+
+.about {
+  padding: 40px 5%;
+  text-align: center;
+  max-width: 800px;
+  margin: auto;
+}
